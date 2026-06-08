@@ -1,0 +1,110 @@
+{% extends "base.html" %}
+{% block title %}About{% endblock %}
+
+{% block content %}
+<section style="padding-top: 120px;">
+  <div class="container">
+    <div class="section-header">
+      <h2>About Us</h2>
+      <p>We're on a mission to make data science accessible, practical, and impactful for everyone.</p>
+      <div class="bar"></div>
+    </div>
+
+    <div class="about-intro">
+      <div class="about-text">
+        <h2>Our Story</h2>
+        <p>Data Science Buddy was founded with a simple belief: that every organisation, regardless of size, deserves access to world-class data science expertise. What started as a small consultancy has grown into a trusted partner for startups, scale-ups, and enterprises across industries.</p>
+        <p>Our team brings together backgrounds in statistics, computer science, and domain expertise from finance, healthcare, e-commerce, and more. We don't just build models — we build understanding.</p>
+        <p>Whether you're looking to optimise operations, launch a data-driven product, or upskill your team, we're here to guide you every step of the way.</p>
+      </div>
+      <div class="about-visual" style="background: var(--gradient); border-radius: var(--radius); padding: 60px; text-align: center; color: var(--white);">
+        <div style="font-size: 5rem; margin-bottom: 16px;">🧑‍🔬</div>
+        <h3 style="font-size: 1.4rem; margin-bottom: 8px;">Data Science Buddy</h3>
+        <p style="opacity: 0.85;">Making data science friendly since day one</p>
+      </div>
+    </div>
+
+    <div class="stats-grid">
+      <div class="stat">
+        <div class="number">150+</div>
+        <div class="label">Projects Delivered</div>
+      </div>
+      <div class="stat">
+        <div class="number">50+</div>
+        <div class="label">Happy Clients</div>
+      </div>
+      <div class="stat">
+        <div class="number">10+</div>
+        <div class="label">Years of Experience</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- Values -->
+<section class="bg-light">
+  <div class="container">
+    <div class="section-header">
+      <h2>Our Values</h2>
+      <div class="bar"></div>
+    </div>
+    <div class="card-grid">
+      <div class="card">
+        <div class="icon">🎯</div>
+        <h3>Impact First</h3>
+        <p>We focus on solutions that deliver measurable business value, not just technical novelty.</p>
+      </div>
+      <div class="card">
+        <div class="icon">📖</div>
+        <h3>Transparency</h3>
+        <p>Clear communication, honest timelines, and no black-box approaches. You'll always know what we're doing and why.</p>
+      </div>
+      <div class="card">
+        <div class="icon">🌱</div>
+        <h3>Continuous Learning</h3>
+        <p>The data science landscape evolves fast. We stay on the cutting edge so you don't have to figure it out alone.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- Team -->
+<section>
+  <div class="container">
+    <div class="section-header">
+      <h2>Our Team</h2>
+      <p>A diverse group of data scientists, engineers, and educators passionate about making data accessible.</p>
+      <div class="bar"></div>
+    </div>
+    <div class="card-grid">
+      <div class="card" style="text-align: center;">
+        <div style="width: 96px; height: 96px; border-radius: 50%; background: var(--gradient); margin: 0 auto 20px; display: flex; align-items: center; justify-content: center; font-size: 2.5rem; color: var(--white);">👨‍💻</div>
+        <h3>Lead Data Scientist</h3>
+        <p style="color: var(--primary); font-weight: 600; margin-bottom: 8px;">PhD in Machine Learning</p>
+        <p>10+ years building production ML systems for Fortune 500 companies.</p>
+      </div>
+      <div class="card" style="text-align: center;">
+        <div style="width: 96px; height: 96px; border-radius: 50%; background: var(--gradient); margin: 0 auto 20px; display: flex; align-items: center; justify-content: center; font-size: 2.5rem; color: var(--white);">👩‍🏫</div>
+        <h3>Head of Training</h3>
+        <p style="color: var(--primary); font-weight: 600; margin-bottom: 8px;">Education & Data Science</p>
+        <p>Designed curricula for 5,000+ students and corporate learners worldwide.</p>
+      </div>
+      <div class="card" style="text-align: center;">
+        <div style="width: 96px; height: 96px; border-radius: 50%; background: var(--gradient); margin: 0 auto 20px; display: flex; align-items: center; justify-content: center; font-size: 2.5rem; color: var(--white);">🧑‍💼</div>
+        <h3>Strategy Consultant</h3>
+        <p style="color: var(--primary); font-weight: 600; margin-bottom: 8px;">MBA & Data Strategy</p>
+        <p>Helped 30+ companies define their data vision and build analytics teams.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- CTA -->
+<section class="cta-section">
+  <div class="container">
+    <h2>Want to Work With Us?</h2>
+    <p>We'd love to hear about your data challenges and explore how we can help.</p>
+    <a href="{{ url_for('contact') }}" class="btn btn-primary">Get in Touch</a>
+  </div>
+</section>
+{% endblock %}

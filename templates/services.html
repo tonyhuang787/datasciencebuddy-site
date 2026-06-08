@@ -1,0 +1,149 @@
+{% extends "base.html" %}
+{% block title %}Services{% endblock %}
+
+{% block content %}
+<section style="padding-top: 120px; padding-bottom: 0;">
+  <div class="container">
+    <div class="section-header">
+      <h2>Our Services</h2>
+      <p>Comprehensive data science solutions designed to drive real results for your business.</p>
+      <div class="bar"></div>
+    </div>
+  </div>
+</section>
+
+<!-- Service 1 -->
+<section>
+  <div class="container">
+    <div class="service-row">
+      <div class="service-content">
+        <h3>📊 Data Analysis & Exploration</h3>
+        <p>Turn raw data into rich insights. We perform thorough exploratory data analysis (EDA), statistical testing, and feature engineering to uncover the stories your data is telling.</p>
+        <ul class="feature-list">
+          <li>Exploratory Data Analysis (EDA)</li>
+          <li>Statistical hypothesis testing</li>
+          <li>Feature engineering & selection</li>
+          <li>Data cleaning & quality assessment</li>
+          <li>Custom reporting & summary dashboards</li>
+        </ul>
+        <a href="{{ url_for('contact') }}" class="btn btn-gradient" style="margin-top: 16px;">Request a Quote</a>
+      </div>
+      <div class="service-visual">📊</div>
+    </div>
+  </div>
+</section>
+
+<!-- Service 2 -->
+<section class="services-alt">
+  <div class="container">
+    <div class="service-row reverse">
+      <div class="service-content">
+        <h3>🤖 Machine Learning & AI</h3>
+        <p>From prototype to production, we build custom machine learning models tailored to your specific business problems — whether it's prediction, classification, NLP, or recommendations.</p>
+        <ul class="feature-list">
+          <li>Supervised & unsupervised learning</li>
+          <li>Natural Language Processing (NLP)</li>
+          <li>Recommendation systems</li>
+          <li>Time series forecasting</li>
+          <li>Model evaluation & optimisation</li>
+        </ul>
+        <a href="{{ url_for('contact') }}" class="btn btn-gradient" style="margin-top: 16px;">Request a Quote</a>
+      </div>
+      <div class="service-visual">🤖</div>
+    </div>
+  </div>
+</section>
+
+<!-- Service 3 -->
+<section>
+  <div class="container">
+    <div class="service-row">
+      <div class="service-content">
+        <h3>📈 Data Visualization & Dashboards</h3>
+        <p>Beautiful, interactive visualisations that make complex data accessible to every stakeholder — from the C-suite to the engineering team.</p>
+        <ul class="feature-list">
+          <li>Interactive dashboards (Plotly, Streamlit, Tableau)</li>
+          <li>Executive reporting & KPI tracking</li>
+          <li>Geospatial & mapping visualisations</li>
+          <li>Custom chart design & branding</li>
+          <li>Automated report generation</li>
+        </ul>
+        <a href="{{ url_for('contact') }}" class="btn btn-gradient" style="margin-top: 16px;">Request a Quote</a>
+      </div>
+      <div class="service-visual">📈</div>
+    </div>
+  </div>
+</section>
+
+<!-- Service 4 -->
+<section class="services-alt">
+  <div class="container">
+    <div class="service-row reverse">
+      <div class="service-content">
+        <h3>🎓 Training & Workshops</h3>
+        <p>Upskill your team with hands-on, practical training in Python, data analysis, machine learning, and the modern data science toolkit.</p>
+        <ul class="feature-list">
+          <li>Python for Data Science bootcamps</li>
+          <li>Machine learning workshops</li>
+          <li>Statistical thinking for non-technical teams</li>
+          <li>Custom corporate training programmes</li>
+          <li>Mentoring & coaching for data teams</li>
+        </ul>
+        <a href="{{ url_for('contact') }}" class="btn btn-gradient" style="margin-top: 16px;">Request a Quote</a>
+      </div>
+      <div class="service-visual">🎓</div>
+    </div>
+  </div>
+</section>
+
+<!-- Service 5 -->
+<section>
+  <div class="container">
+    <div class="service-row">
+      <div class="service-content">
+        <h3>🧭 Data Strategy & Consulting</h3>
+        <p>Not sure where to start? We help organisations define their data vision, choose the right tools and architecture, and build analytics capabilities from the ground up.</p>
+        <ul class="feature-list">
+          <li>Data maturity assessments</li>
+          <li>Tool & platform selection</li>
+          <li>Data architecture design</li>
+          <li>Team building & hiring guidance</li>
+          <li>AI readiness evaluations</li>
+        </ul>
+        <a href="{{ url_for('contact') }}" class="btn btn-gradient" style="margin-top: 16px;">Request a Quote</a>
+      </div>
+      <div class="service-visual">🧭</div>
+    </div>
+  </div>
+</section>
+
+<!-- Service 6 -->
+<section class="services-alt">
+  <div class="container">
+    <div class="service-row reverse">
+      <div class="service-content">
+        <h3>⚙️ MLOps & Deployment</h3>
+        <p>Bridging the gap between experimentation and production. We help you deploy, monitor, and maintain ML models at scale.</p>
+        <ul class="feature-list">
+          <li>Model serving APIs (FastAPI, Flask, Docker)</li>
+          <li>CI/CD pipelines for ML</li>
+          <li>Cloud deployment (AWS, GCP, Azure)</li>
+          <li>Model monitoring & drift detection</li>
+          <li>A/B testing infrastructure</li>
+        </ul>
+        <a href="{{ url_for('contact') }}" class="btn btn-gradient" style="margin-top: 16px;">Request a Quote</a>
+      </div>
+      <div class="service-visual">⚙️</div>
+    </div>
+  </div>
+</section>
+
+<!-- CTA -->
+<section class="cta-section">
+  <div class="container">
+    <h2>Not Sure What You Need?</h2>
+    <p>Book a free discovery call and we'll help you figure out the best path forward.</p>
+    <a href="{{ url_for('contact') }}" class="btn btn-primary">Book a Call</a>
+  </div>
+</section>
+{% endblock %}
